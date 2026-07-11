@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gen AI in MuleSoft | The Future of Integration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+        }
+
+        .step {
+            width: 1000px;
+            height: 600px;
+            padding: 60px;
+            box-sizing: border-box;
+            border-radius: 24px;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            opacity: 0.1;
+            filter: blur(10px);
+            transition: opacity 1s, filter 1s, transform 1s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .step.active {
+            opacity: 1;
+            filter: blur(0px);
+        }
+
+        h1 {
+            font-size: 72px;
+            font-weight: 900;
+            margin: 0 0 20px 0;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            line-height: 1;
+            color: #38bdf8;
+        }
+
+        h2 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #818cf8;
+        }
+
+        p {
+            font-size: 28px;
+            line-height: 1.5;
+            font-weight: 400;
+            color: #e2e8f0;
+        }
+
+        .highlight {
+            color: #f472b6;
+            font-weight: 700;
+        }
+
+        /* Slide Specific Backgrounds */
+        #title {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1600');
+        }
+        #einstein {
+            background-image: linear-gradient(rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=1600');
+        }
+        #natural-lang {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(79, 70, 229, 0.4)), url('https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&q=80&w=1600');
+        }
+        #data-mapping {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(16, 185, 129, 0.3)), url('https://images.unsplash.com/photo-1551288049-bbbda536639a?auto=format&fit=crop&q=80&w=1600');
+        }
+        #governance {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(244, 63, 94, 0.3)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1600');
+        }
+        #efficiency {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(234, 179, 8, 0.3)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1600');
+        }
+        #overview {
+            background: none;
+            box-shadow: none;
+            border: none;
+        }
+
+        #overview h2 {
+            font-size: 100px;
+            text-align: center;
+            width: 100%;
+        }
+
+    </style>
+</head>
+<body class="impress-not-supported">
+
+    <div id="impress">
+
+        <!-- Slide 1: Introduction -->
+        <div id="title" class="step" data-x="0" data-y="0" data-z="0" data-scale="1">
+            <h1>Gen AI <br>in MuleSoft</h1>
+            <p>The dawn of <span class="highlight">Autonomous Integration</span>. Transform how you connect apps, data, and devices with the power of Generative AI.</p>
+        </div>
+
+        <!-- Slide 2: Einstein for Anypoint -->
+        <div id="einstein" class="step" data-x="2000" data-y="0" data-z="0" data-rotate-y="90">
+            <h2>Einstein for Anypoint</h2>
+            <p>Meet your AI co-pilot. Einstein leverages large language models to help developers <span class="highlight">design, build, and manage</span> APIs directly within the Anypoint Platform.</p>
+        </div>
+
+        <!-- Slide 3: Natural Language Integration -->
+        <div id="natural-lang" class="step" data-x="2000" data-y="2000" data-z="0" data-rotate-z="90">
+            <h2>Prompt to Integration</h2>
+            <p>Stop writing boilerplate code. Simply describe your workflow in <span class="highlight">plain English</span>, and let Gen AI generate the flows, connectors, and logic instantly.</p>
+        </div>
+
+        <!-- Slide 4: Intelligent Data Mapping -->
+        <div id="data-mapping" class="step" data-x="0" data-y="2000" data-z="2000" data-rotate-x="90">
+            <h2>Auto-Dataweave</h2>
+            <p>Data transformations made simple. Gen AI predicts complex <span class="highlight">Dataweave mappings</span>, reducing manual errors and cutting development time by up to 70%.</p>
+        </div>
+
+        <!-- Slide 5: Governance & Security -->
+        <div id="governance" class="step" data-x="-2000" data-y="2000" data-z="2000" data-rotate-y="-90">
+            <h2>AI-Driven Governance</h2>
+            <p>Ensure security at scale. Automatically scan APIs for <span class="highlight">vulnerabilities</span> and compliance gaps, with AI-suggested fixes before you even hit "Deploy".</p>
+        </div>
+
+        <!-- Slide 6: The Business Impact -->
+        <div id="efficiency" class="step" data-x="-2000" data-y="0" data-z="4000" data-rotate-x="-90">
+            <h2>Accelerated Velocity</h2>
+            <p>Empower "Citizen Integrators" to build safely while professional developers focus on <span class="highlight">high-value architecture</span>. Lower the barrier to innovation.</p>
+        </div>
+
+        <!-- Slide 7: Overview -->
+        <div id="overview" class="step" data-x="0" data-y="1000" data-z="8000" data-scale="5">
+            <h2>Unleash Integration</h2>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/gh/impress/impress.js@2.0.0/js/impress.js"></script>
+    <script>
+        impress().init();
+    </script>
+</body>
+</html>
